@@ -1,7 +1,4 @@
-
 ## California Workforce Opportunities in Data Skills exist! ##
-
-![](https://goo.gl/images/uxU8hf)
 
 ### GovOps worked with the [Department of Human Resources](http://www.calhr.ca.gov/) and Other Partners to reclassify the Research Analyst Series and incorporated data skills to a rebranded classification.  We believe this will create a clearer career path in data and data analysis. ###
 
