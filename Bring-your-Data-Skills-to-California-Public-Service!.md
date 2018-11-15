@@ -19,3 +19,5 @@ Learn more about the NEW Research Data Analyst Series below:
 * Research Data Supervisor 2 https://www.jobs.ca.gov/JOBSGEN/8PB43.PDF 
 
 * Research Data Manager https://www.jobs.ca.gov/JOBSGEN/8PB45.PDF
+
+To find openings, search https://calcareers.ca.gov/ 
