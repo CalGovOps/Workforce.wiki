@@ -2,7 +2,9 @@
 
 ### GovOps worked with the [Department of Human Resources](http://www.calhr.ca.gov/) and Other Partners to reclassify the Research Analyst Series and incorporated data skills to a rebranded classification.  We believe this will create a clearer career path in data and data analysis. ###
 
-Learn more about the NEW Research Data Analyst Series below: 
+Learn more about the effort here: http://www.calhr.ca.gov/employees/Pages/Research-Data-Series-Classification-Consolidation.aspx
+
+See the Research Data Analyst Series Specifications below: 
 
 * Research Data Analyst 1 https://www.jobs.ca.gov/JOBSGEN/8PB37.PDF 
 
